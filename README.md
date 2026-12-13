@@ -13,7 +13,7 @@ Proposta de novo site da Suflex. Esta cópia serve para a equipe revisar e não 
 ## Observações
 
 - Os botões “Receber orçamento” levam ao formulário oficial da Suflex na RD Station. Um envio feito por aqui gera um contato real.
-- O formulário de cadastro de embaixadores da Buzzlead só abre em domínios autorizados na conta da Suflex. Nesta cópia aparece um cartão com o botão “Fazer meu cadastro”, que abre o formulário oficial.
+- O cadastro de embaixadores usa o formulário oficial da Buzzlead, que carrega dentro da página. Um cadastro feito aqui é real e entra no programa da Suflex. Não faça cadastros de teste.
 - Valores e condições do programa vêm da página atual do Indica Suflex. Confira com a equipe da Suflex antes da publicação.
 
 Capturas de tela na pasta [`capturas`](capturas/).
